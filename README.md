@@ -7,8 +7,7 @@
   <br>
 
   <p>
-    Focusing on <b>Backend Development</b>, <b>Automation</b>, and <b>Containerization</b>.<br>
-    Currently scaling up my main projects below 👇
+    My main projects:
   </p>
 
   <br>
