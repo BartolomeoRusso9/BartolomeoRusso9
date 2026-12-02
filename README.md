@@ -35,17 +35,6 @@
 
   <br>
 
-  <!-- GRAFICO ROSA INGRANDITO -->
-  <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
-    <tr>
-      <td align="center" valign="top">
-        <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=BartolomeoRusso9&theme=tokyonight&hide_border=true&area=true" alt="Activity Graph" />
-      </td>
-    </tr>
-  </table>
-
-  <br>
-
   <h3>Arsenal & Tech Stack</h3>
   <img src="https://skillicons.dev/icons?i=python,docker,linux,git,bash,nodejs,regex,postgres,cpp&theme=dark&perline=12" />
 
